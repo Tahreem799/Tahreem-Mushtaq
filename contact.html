@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contact | Fatima Nadeem</title>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+<style>
+:root {
+  --bg: #1E1B29;
+  --card: #2A2336;
+  --accent: #7B61FF;
+  --text-dark: #E0E0E0;
+  --text-light: #B5B5B5;
+  --shadow: rgba(0,0,0,0.6);
+}
+
+body {
+  margin:0;
+  font-family:'Poppins', sans-serif;
+  background: var(--bg);
+  color: var(--text-dark);
+}
+
+nav {
+  display:flex;
+  justify-content:center;
+  padding:18px 0;
+  gap:12px;
+}
+nav a {
+  text-decoration:none;
+  padding:10px 20px;
+  background: var(--accent);
+  color:#fff;
+  border-radius:12px;
+  font-weight:600;
+  transition: all 0.25s ease;
+}
+nav a:hover {
+  background:#A084FF;
+  transform:translateY(-3px);
+  box-shadow:0 4px 12px var(--shadow);
+}
+
+.container {
+  max-width:700px;
+  margin:auto;
+  padding:50px 20px;
+  text-align:center;
+}
+
+.contact-card {
+  background: var(--card);
+  padding:35px;
+  border-radius:18px;
+  box-shadow:0 6px 20px var(--shadow);
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+.contact-card:hover {
+  transform:translateY(-5px);
+  box-shadow:0 10px 30px var(--shadow);
+}
+
+.contact-card p {
+  font-size:16px;
+  margin:15px 0;
+  color: var(--text-dark);
+}
+
+.contact-card i {
+  margin-right:10px;
+  color: var(--accent);
+}
+</style>
+</head>
+<body>
+<nav>
+  <a href="index.html">About Me</a>
+  <a href="projects.html">Projects</a>
+  <a href="contact.html">Contact</a>
+</nav>
+
+<div class="container">
+  <div class="contact-card">
+    <h2>Contact Me</h2>
+    <p><i class="fas fa-envelope"></i>tehreemmushtaq799@gmail.com</p>
+    <p><i class="fas fa-phone"></i> 0311-7366530</p>
+  </div>
+</div>
+</body>
+</html>

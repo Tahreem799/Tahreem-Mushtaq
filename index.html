@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>About Me | Tahreem Mushtaq</title>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+<style>
+:root {
+  --bg: #1E1B29;
+  --card: #2A2336;
+  --accent: #7B61FF;
+  --text-dark: #E0E0E0;
+  --text-light: #B5B5B5;
+  --shadow: rgba(0,0,0,0.6);
+}
+
+body {
+  margin:0;
+  font-family:'Poppins', sans-serif;
+  background: var(--bg);
+  color: var(--text-dark);
+}
+
+nav {
+  display:flex;
+  justify-content:center;
+  padding:18px 0;
+  gap:12px;
+}
+nav a {
+  text-decoration:none;
+  padding:10px 20px;
+  background: var(--accent);
+  color:#fff;
+  border-radius:12px;
+  font-weight:600;
+  transition: all 0.25s ease;
+}
+nav a:hover {
+  background:#A084FF;
+  transform:translateY(-3px);
+  box-shadow:0 4px 12px var(--shadow);
+}
+
+.container {
+  max-width:1000px;
+  margin:auto;
+  padding:50px 20px;
+}
+
+.intro {
+  display:flex;
+  flex-wrap:wrap;
+  align-items:center;
+  gap:40px;
+  background: var(--card);
+  border-radius:20px;
+  padding:40px;
+  box-shadow:0 6px 20px var(--shadow);
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+.intro:hover {
+  transform: translateY(-5px);
+  box-shadow:0 10px 30px var(--shadow);
+}
+
+.intro img {
+  width:260px;
+  height:260px;
+  border-radius:50%;
+  object-fit:cover;
+  border:5px solid var(--accent);
+  box-shadow:0 4px 16px var(--shadow);
+  transition:transform 0.25s ease, box-shadow 0.25s ease;
+}
+.intro img:hover {
+  transform:translateY(-4px);
+  box-shadow:0 8px 20px var(--shadow);
+}
+
+h1 { 
+  margin:0 0 12px; 
+  font-size:36px; 
+  color:var(--text-dark);
+}
+p { 
+  font-size:17px; 
+  line-height:1.6; 
+  color:var(--text-light); 
+}
+
+@media(max-width:720px) {
+  .intro img { width:200px; height:200px; }
+}
+</style>
+</head>
+<body>
+<nav>
+  <a href="index.html">About Me</a>
+  <a href="projects.html">Projects</a>
+  <a href="contact.html">Contact</a>
+</nav>
+
+<div class="container">
+  <div class="intro">
+    <img src="myphoto.jpg" alt="Fatima Nadeem">
+    <div>
+      <h1>Tahreem Mushtaq</h1>
+      <p>Hello! I'm Tahreem Mushtaq, a student at Kinnaird College for Women University (Computer Science). I enjoy learning new skills, expressing creativity, and building modern, elegant websites. My focus is on HTML and CSS to create visually appealing, clean web designs.</p>
+    </div>
+  </div>
+</div>
+</body>
+</html>
